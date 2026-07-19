@@ -1,5 +1,7 @@
 # ELD Route Planner & HOS Log Generator
 
+**Live Application URL**: [https://eld-route-planner-ten.vercel.app](https://eld-route-planner-ten.vercel.app)
+
 A full-stack monorepo application designed to help commercial truck drivers plan routes and automatically simulate FMCSA Hours of Service (HOS) logs. The app takes a start, pickup, and drop-off address, queries routing paths from OSRM, evaluates safety limits (11-hour driving, 14-hour workday, 8-hour driving breaks, and 70-hour rolling cycles), and splits the journey into compliant, print-ready daily log sheets.
 
 ## Repository Structure

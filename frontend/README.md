@@ -1,5 +1,7 @@
 # ELD Route Planner & HOS Log Generator - Frontend
 
+**Live Demo URL**: [https://eld-route-planner-ten.vercel.app](https://eld-route-planner-ten.vercel.app)
+
 A React-based interactive planning application designed for commercial motor vehicle drivers. It integrates mapping overlays with simulated log sheets to let drivers audit compliance with FMCSA Hours of Service (HOS) rules before starting a journey.
 
 ## Features
