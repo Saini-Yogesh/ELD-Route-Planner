@@ -1,0 +1,473 @@
+.logContainer {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  margin-top: 1.5rem;
+  color: var(--text-primary);
+}
+
+/* Paper-styled DOT Header Elements */
+.paperLogHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.dotRowTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.dotLeft {
+  font-weight: 500;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.dotCenter {
+  text-align: center;
+  flex: 1.5;
+}
+
+.mainTitle {
+  font-family: var(--font-title);
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+}
+
+.subTitle {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.dotRight {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-align: right;
+  flex: 1.2;
+}
+
+.dotRowFields {
+  display: grid;
+  grid-template-columns: 2.2fr 1.8fr 2.5fr 1.5fr;
+  gap: 1.5rem;
+  align-items: flex-end;
+}
+
+.dateField {
+  display: flex;
+  flex-direction: column;
+}
+
+.underlineRow {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1.5px solid var(--text-primary);
+  padding-bottom: 4px;
+}
+
+.dateVal {
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.milesField, .vehicleField {
+  display: flex;
+  flex-direction: column;
+}
+
+.underlineVal {
+  display: block;
+  border-bottom: 1.5px solid var(--text-primary);
+  padding-bottom: 4px;
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-align: center;
+  min-height: 28px;
+}
+
+.dotRowSignatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: flex-end;
+  margin-top: 0.5rem;
+}
+
+.carrierCol, .driverSignatureCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.printActionCol {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.printBtn {
+  display: flex;
+  align-items: center;
+  background: var(--color-primary-glow);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.printBtn:hover {
+  background: var(--color-primary);
+  color: white;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+}
+
+/* SVG Log Grid Styles */
+.svgWrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+  background: #0b0f19;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.5rem;
+  border: 1px solid #1e293b;
+}
+
+.gridSvg {
+  min-width: 920px;
+  display: block;
+}
+
+.rowLabel {
+  fill: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--font-body);
+}
+
+.gridText {
+  fill: var(--text-secondary);
+  font-size: 11px;
+  font-family: var(--font-body);
+}
+
+.totalVal {
+  fill: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-title);
+}
+
+.borderLine {
+  stroke: #334155;
+  stroke-width: 1.5;
+}
+
+.statusBand {
+  transition: fill var(--transition-normal);
+}
+
+
+.hourLine {
+  stroke: #1e293b;
+  stroke-dasharray: 2 2;
+  stroke-width: 1;
+}
+
+.quarterLine {
+  stroke: #111827;
+  stroke-dasharray: 1 3;
+  stroke-width: 0.75;
+}
+
+.statusPolyline {
+  filter: drop-shadow(0 0 4px rgba(6, 182, 212, 0.7));
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* =24 grand total and diagonal remarks styles */
+.grandTotalText {
+  fill: var(--text-primary);
+  font-size: 14px;
+  font-weight: 800;
+  font-family: var(--font-title);
+  letter-spacing: 0.05em;
+  text-decoration: underline;
+}
+
+.remarksDiagText {
+  fill: var(--color-accent);
+  font-size: 10px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+}
+
+/* Pro / Shipping details row */
+.shippingNumberRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.shippingNumberRow strong {
+  color: var(--text-secondary);
+}
+
+.shippingUnderline {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  border-bottom: 1.5px solid var(--text-primary);
+  padding: 0 1rem 2px 1rem;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* HOS Recap styles */
+.recapContainer {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.recapTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.recapGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.recapItem {
+  display: flex;
+  flex-direction: column;
+  background: #111827;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+}
+
+.recapLabel {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.recapValue {
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.recapSafe {
+  color: var(--color-success);
+}
+
+.recapAlert {
+  color: var(--color-danger);
+}
+
+/* Chronological events log table */
+.eventsTableSection {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+}
+
+.eventsTableTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.eventsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.825rem;
+  margin-bottom: 1rem;
+}
+
+.eventsTable th {
+  background: #111827;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1.5px solid var(--border-color);
+}
+
+.eventsTable td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.eventsTable tr:hover {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.badgeOffDuty {
+  background: rgba(100, 116, 139, 0.15);
+  color: #94a3b8;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.badgeSleeper {
+  background: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+  border: 1px solid rgba(129, 140, 248, 0.3);
+}
+
+.badgeDriving {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.badgeOnDuty {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.timeCol {
+  font-family: var(--font-title);
+  font-weight: 600;
+}
+
+.locCol {
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.remarkCol {
+  color: var(--text-muted);
+}
+
+/* PRINT MEDIA OVERRIDES FOR PERFECT PAPER COPY */
+@media print {
+  .statusBand {
+    display: none !important;
+  }
+
+  :global(body) {
+    background: white !important;
+    color: black !important;
+  }
+
+  :global(.print-log) {
+    position: relative !important;
+    width: 100% !important;
+    border: none !important;
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  :global(.print-log) * {
+    background: transparent !important;
+    color: black !important;
+    text-shadow: none !important;
+    filter: none !important;
+    border-bottom-color: black !important;
+  }
+  :global(.print-log) .printBtn {
+    display: none !important;
+  }
+  :global(.print-log) .underlineVal,
+  :global(.print-log) .shippingUnderline,
+  :global(.print-log) .underlineRow {
+    border-bottom: 1.5px solid black !important;
+  }
+  :global(.print-log) .borderLine {
+    stroke: black !important;
+  }
+  :global(.print-log) .hourLine {
+    stroke: #555 !important;
+  }
+  :global(.print-log) .quarterLine {
+    stroke: #888 !important;
+  }
+  :global(.print-log) polyline {
+    stroke: black !important;
+  }
+  :global(.print-log) .remarksDiagText {
+    fill: black !important;
+    font-weight: 700 !important;
+  }
+  :global(.print-log) .recapContainer {
+    display: none !important; /* Hide recap in strict paper log view */
+  }
+  :global(.print-log) .eventsTable th {
+    background: #eaeaea !important;
+    color: black !important;
+    border-bottom: 2px solid black !important;
+  }
+  :global(.print-log) .eventsTable td {
+    border-bottom: 1px solid #ccc !important;
+    color: black !important;
+  }
+  :global(.print-log) .statusBadge {
+    border: 1px solid black !important;
+    color: black !important;
+    background: transparent !important;
+  }
+}
+

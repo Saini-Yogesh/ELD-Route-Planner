@@ -1,0 +1,14 @@
+{
+  "name": "eld-route-planner-workspace",
+  "version": "1.0.0",
+  "description": "Monorepo workspace for ELD Route Planner & Log Generator",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "concurrently \"npm run start --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "private": true
+}
