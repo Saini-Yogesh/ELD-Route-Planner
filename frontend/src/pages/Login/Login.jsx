@@ -1,7 +1,8 @@
 import React, { useState, useContext } from 'react';
-import { useNavigate, Navigate } from 'react-router-dom';
+import { useNavigate, Navigate, Link } from 'react-router-dom';
 import { AuthContext } from '../../contexts/AuthContext';
 import styles from './Login.module.css';
+import logoImg from '../../../logo.png';
 
 const Login = () => {
   const { user, login, register } = useContext(AuthContext);
@@ -53,21 +54,24 @@ const Login = () => {
 
   return (
     <div className={styles.container}>
-      <div className={styles.glassCard}>
-        <div className={styles.logoHeader}>
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" className={styles.logoIcon}>
-            <path d="M14 18H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h8" />
-            <path d="M19 16h-5V8h3a2 2 0 0 1 2 2z" />
-            <circle cx="7.5" cy="18.5" r="2.5" />
-            <circle cx="16.5" cy="18.5" r="2.5" />
-            <path d="M12 2a10 10 0 1 1-10 10" stroke="#3b82f6" />
-            <polyline points="12 6 12 12 15 15" stroke="#3b82f6" />
+      <div className={styles.backHomeWrapper}>
+        <Link to="/" className={styles.backHomeBtn}>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginRight: '6px' }}>
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
           </svg>
+          Back to Homepage
+        </Link>
+      </div>
+
+      <div className={styles.glassCard}>
+        <Link to="/" className={styles.logoHeader} style={{ textDecoration: 'none' }}>
+          <img src={logoImg} className={styles.logoIcon} alt="ELD Route Planner Logo" />
           <h1 className={styles.brandTitle}>
             ELD <span className={styles.cyanText}>Route Planner</span>
           </h1>
           <p className={styles.subtitle}>FMCSA-compliant route planner & log generator</p>
-        </div>
+        </Link>
 
         {error && <div className={styles.errorMessage}>{error}</div>}
 

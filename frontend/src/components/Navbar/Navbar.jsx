@@ -12,9 +12,11 @@ const Navbar = () => {
 
   return (
     <nav className={styles.navbar}>
-      <div className={styles.logoSection}>
-        <img src={logoImg} className={styles.logoIcon} alt="ELD Route Planner Logo" />
-        <span className={styles.title}>ELD <span className={styles.cyanText}>Route Planner</span></span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <Link to="/" className={styles.logoSection} style={{ textDecoration: 'none' }}>
+          <img src={logoImg} className={styles.logoIcon} alt="ELD Route Planner Logo" />
+          <span className={styles.title}>ELD <span className={styles.cyanText}>Route Planner</span></span>
+        </Link>
 
         <div className={styles.navLinks}>
           <Link
